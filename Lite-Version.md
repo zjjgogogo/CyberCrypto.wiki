@@ -1,0 +1,1 @@
+The Lite Version support functions like below:
