@@ -13,5 +13,7 @@ The Lite Version support functions like below:
 - Hex
 - UrlEncode/Decode
 
+AES-128
+
 
 
