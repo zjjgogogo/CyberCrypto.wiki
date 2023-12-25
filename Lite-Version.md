@@ -12,3 +12,6 @@ The Lite Version support functions like below:
 - Base64
 - Hex
 - UrlEncode/Decode
+
+
+
