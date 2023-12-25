@@ -13,6 +13,9 @@ The Lite Version support functions like below:
 - Hex
 - UrlEncode/Decode
 
+---
+
+**NODES DETAIL**
 
 * AES-128
 
