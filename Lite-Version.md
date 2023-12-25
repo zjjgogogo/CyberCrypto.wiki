@@ -1,4 +1,4 @@
-The Lite Version supports Nodes like below:
+The Lite Version supports Blueprint Nodes like below:
 
 ### AES-128 
 
