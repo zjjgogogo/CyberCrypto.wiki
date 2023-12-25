@@ -1,23 +1,23 @@
 The Lite Version support functions like below:
 
-- <a id="AES128">AES-128</a>
-- <a name="DES">DES</a>
-- <a name="3DES">3DES</a>
-- <a name="MD5">MD5</a>
-- <a name="SHA1">SHA1</a>
-- <a name="SHAA256">SHA256</a>
-- <a name="HMACMD5">HMac-MD5</a>
-- <a name="HMACSHA1">HMac-SHA1</a>
-- <a name="HMACSHA256">HMac-SHA256</a>
-- <a name="BASE64">Base64</a>
-- <a name="HEX">Hex</a>
-- <a name="URL">UrlEncode/Decode</a>
+- <a href="#aes128">AES-128</a>
+- <a href="#DES">DES</a>
+- <a href="#3DES">3DES</a>
+- <a href="#MD5">MD5</a>
+- <a href="#SHA1">SHA1</a>
+- <a href="#SHAA256">SHA256</a>
+- <a href="#HMACMD5">HMac-MD5</a>
+- <a href="#HMACSHA1">HMac-SHA1</a>
+- <a href="#HMACSHA256">HMac-SHA256</a>
+- <a href="#BASE64">Base64</a>
+- <a href="#HEX">Hex</a>
+- <a href="#URL">UrlEncode/Decode</a>
 
 ---
 
 **NODES DETAIL**
 
-* [AES-128](#AES128)
+* [AES-128](#aes128)
 
 ![AES-128](https://raw.githubusercontent.com/zjjgogogo/CyberCrypto/main/screenshots/AES-128.png)
 
