@@ -1,4 +1,4 @@
-The Lite Version support functions like below:
+The Lite Version supports Nodes like below:
 
 ### AES-128 
 
